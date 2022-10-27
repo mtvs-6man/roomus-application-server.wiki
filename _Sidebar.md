@@ -1,5 +1,6 @@
 # [HOME](https://github.com/mtvs-6man/roomus-application-server/wiki)
-### 설계
+## 설계
+* [이벤트 스토밍](https://miro.com/app/board/uXjVOm3nk-Q=/?share_link_id=65070344514)
 
 ## 구현
 ### 프로젝트 컨벤션
